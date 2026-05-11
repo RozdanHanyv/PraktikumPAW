@@ -1,4 +1,4 @@
-/* Konsep Dasar Box-Model [cite: 60] */
+
 * {
     margin: 0;
     padding: 0;
@@ -21,7 +21,7 @@ body {
     padding: 20px;
 }
 
-/* Navigasi mobile disembunyikan di desktop */
+
 .mobile-nav {
     display: none;
     margin-bottom: 40px;
@@ -36,7 +36,7 @@ body {
     gap: 15px;
 }
 
-/* Gaya Kartu Desktop [cite: 51] */
+
 .auth-card {
     background-color: #161a1e;
     padding: 40px 30px;
@@ -87,10 +87,10 @@ input {
 .footer-link { margin-top: 30px; color: #929aa5; font-size: 11pt; }
 .footer-link a { color: #ffffff; text-decoration: underline; }
 
-/* --- RESPONSIVE RULES (MOBILE) ---  */
+
 @media (max-width: 480px) {
     body {
-        align-items: flex-start; /* Tampilan mobile dimulai dari atas */
+        align-items: flex-start; 
         background-color: #0b0e11;
     }
 
@@ -99,18 +99,18 @@ input {
     }
 
     .mobile-nav {
-        display: block; /* Munculkan navigasi "Go back" */
+        display: block;
     }
 
     .auth-card {
-        background-color: transparent; /* Hilangkan latar belakang kartu */
-        border: none; /* Hilangkan border sesuai gambar mobile */
+        background-color: transparent; 
+        border: none; 
         padding: 0;
         text-align: left;
     }
 
-    .desktop-only {
-        display: none; /* Sembunyikan judul "Login/Sign up" besar sesuai gambar */
+    .desktop-mobile {
+        text-align: center; 
     }
 
     .subtitle {
@@ -122,7 +122,7 @@ input {
     input {
         background-color: #0b0e11;
         border-color: #2d3339;
-        padding: 18px; /* Input lebih tinggi di mobile */
+        padding: 18px;
     }
 
     .btn-primary {
