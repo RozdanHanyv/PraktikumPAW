@@ -1,0 +1,139 @@
+/* Konsep Dasar Box-Model [cite: 60] */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #0b0e11;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 440px;
+    padding: 20px;
+}
+
+/* Navigasi mobile disembunyikan di desktop */
+.mobile-nav {
+    display: none;
+    margin-bottom: 40px;
+}
+
+.back-link {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18pt;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Gaya Kartu Desktop [cite: 51] */
+.auth-card {
+    background-color: #161a1e;
+    padding: 40px 30px;
+    border-radius: 8px;
+    border: 1px solid #2d3339;
+    text-align: center;
+}
+
+h1 { font-size: 24pt; margin-bottom: 10px; }
+.subtitle { color: #929aa5; margin-bottom: 35px; font-size: 11pt; }
+.subtitle a { color: #ffffff; text-decoration: underline; }
+
+.form-group { text-align: left; margin-bottom: 25px; }
+label { display: block; margin-bottom: 10px; font-size: 12pt; }
+
+input {
+    width: 100%;
+    padding: 14px;
+    background-color: #0b0e11;
+    border: 1px solid #2d3339;
+    border-radius: 8px;
+    color: #ffffff;
+}
+
+.password-wrapper { position: relative; }
+.show-password-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #929aa5;
+    cursor: pointer;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 15px;
+    background-color: #3b71ca;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 12pt;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.footer-link { margin-top: 30px; color: #929aa5; font-size: 11pt; }
+.footer-link a { color: #ffffff; text-decoration: underline; }
+
+/* --- RESPONSIVE RULES (MOBILE) ---  */
+@media (max-width: 480px) {
+    body {
+        align-items: flex-start; /* Tampilan mobile dimulai dari atas */
+        background-color: #0b0e11;
+    }
+
+    .container {
+        padding: 30px 20px;
+    }
+
+    .mobile-nav {
+        display: block; /* Munculkan navigasi "Go back" */
+    }
+
+    .auth-card {
+        background-color: transparent; /* Hilangkan latar belakang kartu */
+        border: none; /* Hilangkan border sesuai gambar mobile */
+        padding: 0;
+        text-align: left;
+    }
+
+    .desktop-only {
+        display: none; /* Sembunyikan judul "Login/Sign up" besar sesuai gambar */
+    }
+
+    .subtitle {
+        text-align: center;
+        font-size: 13pt;
+        margin-bottom: 50px;
+    }
+
+    input {
+        background-color: #0b0e11;
+        border-color: #2d3339;
+        padding: 18px; /* Input lebih tinggi di mobile */
+    }
+
+    .btn-primary {
+        margin-top: 40px;
+    }
+
+    .footer-link {
+        position: fixed;
+        bottom: 40px;
+        left: 0;
+        width: 100%;
+        text-align: center;
+    }
+}
